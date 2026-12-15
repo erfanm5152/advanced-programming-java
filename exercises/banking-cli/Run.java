@@ -1,4 +1,3 @@
-import java.io.Console;
 import java.util.Scanner;
 
 public class Run {
@@ -124,6 +123,11 @@ public class Run {
                     }
                     break;
                 case 3://System Admin
+                    String demoAdminPassword = System.getenv("AP_DEMO_ADMIN_PASSWORD");
+                    if (demoAdminPassword == null || demoAdminPassword.isBlank()) {
+                        System.out.println("Set AP_DEMO_ADMIN_PASSWORD to use the demo admin menu.");
+                        break;
+                    }
                     String adminUser;
                     String adminPassword;
                     System.out.println("(type back to back)");
@@ -137,7 +141,7 @@ public class Run {
                     if (adminPassword.equalsIgnoreCase("back")) {
                         break;
                     }
-                    if (adminUser.equals("sysadmin") && adminPassword.equals("1234")) {
+                    if (adminUser.equals("sysadmin") && adminPassword.equals(demoAdminPassword)) {
                         System.out.println("Logged in as sysadmin.");
                         outer:
                         while (true) {
