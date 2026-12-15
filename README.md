@@ -4,13 +4,13 @@ Seven Java programs from the second-semester Advanced Programming course at Amir
 
 | Assignment | Exercise | What it covers |
 | --- | --- | --- |
-| 2 | `custom-linked-list` | A linked list and a console demo |
-| 2 | `banking-cli` | An in-memory model of users, accounts, and transactions |
-| 3 | `stack` | A stack backed by linked nodes |
-| 3 | `store-inventory` | Products, inventory, and a shopping basket |
-| 4 | `card-board-game` | A card-based board game with local and computer-controlled players |
-| 5 | `observer-club-news` | Follower notifications through club and news objects |
-| 5 | `observer-news-channels` | The same broadcasting exercise organized around separate channels |
+| 2 | [custom-linked-list](exercises/custom-linked-list/) | A linked list and a console demo |
+| 2 | [banking-cli](exercises/banking-cli/) | An in-memory model of users, accounts, and transactions |
+| 3 | [stack](exercises/stack/) | A stack backed by linked nodes |
+| 3 | [store-inventory](exercises/store-inventory/) | Products, inventory, and a shopping basket |
+| 4 | [card-board-game](exercises/card-board-game/) | A card-based board game with local and computer-controlled players |
+| 5 | [observer-club-news](exercises/observer-club-news/) | Follower notifications through club and news objects |
+| 5 | [observer-news-channels](exercises/observer-news-channels/) | The same broadcasting exercise organized around separate channels |
 
 ## Run an exercise
 
