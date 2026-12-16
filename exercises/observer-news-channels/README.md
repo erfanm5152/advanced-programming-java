@@ -18,6 +18,14 @@ Use JDK 16 or later. From this exercise directory in PowerShell:
 
 ## Try it
 
-The demo runs from its built-in fixtures. Compare the first batch of recipient lines with the second batch after subscriptions are removed. The [club-objects exercise](../observer-club-news/) models similar notifications using the subjects directly.
+The [demo](Run.java) publishes the same fixture stories before and after unsubscribing two followers. Follow these three deliveries across the separator.
+
+| Story publisher | First batch | After unsubscribe |
+| --- | --- | --- |
+| Barcelona club channel | Follower `a` receives its club stories | Follower `a` stops receiving them |
+| Barcelona players channel | Follower `b` receives the Messi story | Follower `b` still receives it |
+| PSG players channel | Follower `b` receives the Neymar story | Follower `b` stops receiving it |
+
+A club's players channel owns its subscriber list. In the [club-objects exercise](../observer-club-news/), the subscriber list instead belongs to each observable player, so the caller can unsubscribe from a single player.
 
 ![A notification excerpt from separate club and player channels.](sample.png)

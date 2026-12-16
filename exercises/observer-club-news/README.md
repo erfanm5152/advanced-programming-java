@@ -25,6 +25,8 @@ Use JDK 16 or later. From this exercise directory in PowerShell:
 
 ## Try it
 
-The demo runs from its built-in fixtures. Watch the recipient lines before and after the separator, where the program removes a follower subscription and sends another batch of stories.
+The [built-in demo](Run.java) republishes the same set of fixture stories after follower `a` removes their subscription to Barcelona and follower `b` removes their subscription to Neymar. The second batch omits those deliveries and still sends the Messi story to follower `b`.
+
+The [player adapter](AdaptedPlayer.java) wraps a `Player` and provides the observable behavior. A call to [`Club.followPlayers`](Club.java) iterates over the club's current adapted players and subscribes a follower to each. The [channel variant](../observer-news-channels/) moves that subscription boundary to the club's players channel.
 
 ![A notification excerpt from the built-in club and player fixtures.](sample.png)
