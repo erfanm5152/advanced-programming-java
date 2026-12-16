@@ -12,6 +12,8 @@ Seven Java programs from the second-semester Advanced Programming course at Amir
 | 5 | [observer-club-news](exercises/observer-club-news/) | Follower notifications through club and news objects |
 | 5 | [observer-news-channels](exercises/observer-news-channels/) | The same broadcasting exercise organized around separate channels |
 
+Each exercise page describes its problem, the classes or data structures that solve it, and an example from the running program. The first two assignments focus on data structures and object responsibilities. The game adds turn-dependent behavior, and the observer exercises model subscription and notification.
+
 ## Run an exercise
 
 Use a JDK with `java` and `javac` on your PATH. These commands were tested with JDK 16.

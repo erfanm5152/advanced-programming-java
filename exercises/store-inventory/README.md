@@ -4,6 +4,10 @@ Assignment 3 from Advanced Programming at Amirkabir University of Technology.
 
 A console shop with a predefined catalog, stock counts, a shopping basket, and a running basket total.
 
+## Problem and solution
+
+Keep a catalog, stock quantities and a basket consistent while the customer adds or removes items. [Inventory](Inventory.java) maps products to available stock. [Basket](Basket.java) stores the selected products and derives their total from prices. The [console runner](Main.java) moves one item between those two collections on each add or remove command. Check the basket and stock together to see the effect of returning an item.
+
 ## Run
 
 Use JDK 16 or later. From this exercise directory in PowerShell:

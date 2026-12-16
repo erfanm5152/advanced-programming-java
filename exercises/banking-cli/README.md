@@ -4,6 +4,10 @@ Assignment 2 from Advanced Programming at Amirkabir University of Technology.
 
 An in-memory simulation with user registration, account creation, deposits, withdrawals, transfers, and a transaction history.
 
+## Problem and solution
+
+The exercise models how bank users open accounts and carry out transactions from a menu. A [user](User.java) owns a collection of [accounts](Account.java). Each account stores its balance and [transaction records](Transaction.java). The [banking system](BankingSystem.java) manages the collections and connects the menu choices to those objects. A useful check is to open an account, make a deposit or withdrawal, and compare the displayed balance with the recorded movement.
+
 ## Run
 
 Use JDK 16 or later. From this exercise directory in PowerShell:

@@ -4,6 +4,10 @@ Assignment 3 from Advanced Programming at Amirkabir University of Technology.
 
 A linked stack reverses the order of integers in a linked list. The program pushes the original list onto the stack, then rebuilds the list by popping the stack.
 
+## Problem and solution
+
+Reverse a sequence using last-in, first-out access. The exercise traverses the input list, pushes each value onto its [linked stack](Stack.java), then pops entries to rebuild the list. The first value popped is the last value read. For `n` entries this takes linear work and a stack of up to `n` nodes.
+
 ## Run
 
 Use JDK 16 or later. From this exercise directory in PowerShell:

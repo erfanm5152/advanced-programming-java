@@ -4,6 +4,10 @@ Assignment 4 from Advanced Programming at Amirkabir University of Technology.
 
 A turn-based console card game for three to five local players. It shows each player’s hand size, the direction of play, and the card in the middle. Special cards can change the next turn or the direction.
 
+## Problem and solution
+
+Represent a shared turn-based card game that can combine human and computer-controlled players. [BoardGame](BoardGame.java) holds the cards in circulation. [Game](Game.java) tracks whose turn is next, requests a playable card, and applies the effects exposed by the specialized [Capable](Capable.java) card classes. The example shows the current middle card and the change in hand sizes as turns proceed.
+
 ## Run
 
 Use JDK 16 or later. From this exercise directory in PowerShell:
